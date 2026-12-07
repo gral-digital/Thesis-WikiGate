@@ -1,1 +1,0 @@
-"""Valutazione controllata della proposta."""
