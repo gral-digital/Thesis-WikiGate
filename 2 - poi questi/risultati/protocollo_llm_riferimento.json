@@ -1,0 +1,46 @@
+[
+  {
+    "modello": "riferimento",
+    "passo": "pagina",
+    "risposte_valutate": 225,
+    "risposte_corrette": 1.0,
+    "token_ingresso_medi": 208.64444444444445,
+    "token_uscita_medi": 8.671111111111111
+  },
+  {
+    "modello": "riferimento",
+    "passo": "interpretazione",
+    "risposte_valutate": 225,
+    "risposte_corrette": 1.0,
+    "token_ingresso_medi": 659.5955555555555,
+    "token_uscita_medi": 51.013333333333335,
+    "decisioni_corrette": 1.0,
+    "interpretazioni_esatte": 1.0
+  },
+  {
+    "modello": "riferimento",
+    "passo": "sql_contratto",
+    "risposte_valutate": 15,
+    "risposte_corrette": 1.0,
+    "token_ingresso_medi": 672.6,
+    "token_uscita_medi": 80.46666666666667
+  },
+  {
+    "modello": "riferimento",
+    "passo": "libera",
+    "risposte_valutate": 225,
+    "risposte_corrette": 1.0,
+    "token_ingresso_medi": 1277.4133333333334,
+    "token_uscita_medi": 66.34222222222222,
+    "decisioni_corrette": 1.0
+  },
+  {
+    "modello": "riferimento",
+    "passo": "sql",
+    "risposte_valutate": 225,
+    "risposte_corrette": 0.8444444444444444,
+    "token_ingresso_medi": 524.6444444444444,
+    "token_uscita_medi": 99.1511111111111,
+    "decisioni_corrette": 0.5511111111111111
+  }
+]

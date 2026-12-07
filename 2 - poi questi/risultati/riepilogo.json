@@ -1,0 +1,644 @@
+{
+  "istanza": {
+    "seme": 20261031,
+    "compilazione": "2026-10-31",
+    "domande_il": "2026-11-20",
+    "database": {
+      "aree": 5,
+      "punti_vendita": 15,
+      "articoli": 40,
+      "ordini": 50399,
+      "resi": 3270,
+      "registro_modifiche": 996,
+      "colonne": 31
+    },
+    "rettifiche_dopo_compilazione": 25,
+    "resi_registrati_dopo_compilazione": 8,
+    "rettifiche_nei_mesi_coperti": 17,
+    "resi_tardivi_nei_mesi_coperti": 0,
+    "ordini_dopo_compilazione": 1142,
+    "resi_dopo_compilazione": 62,
+    "numero_domande": 225,
+    "colonne_schema": 31,
+    "token_schema": 307,
+    "token_pagine": {
+      "2": {
+        "andamento-vendite-per-area": {
+          "completa": 871,
+          "frontmatter": 314,
+          "prosa": 279
+        },
+        "glossario-indicatori": {
+          "completa": 479,
+          "frontmatter": 30,
+          "prosa": 447
+        },
+        "politica-di-reso": {
+          "completa": 475,
+          "frontmatter": 28,
+          "prosa": 445
+        },
+        "resi-e-rimborsi": {
+          "completa": 1185,
+          "frontmatter": 466,
+          "prosa": 375
+        },
+        "schema": {
+          "completa": 622,
+          "frontmatter": 143,
+          "prosa": 477
+        }
+      },
+      "1": {
+        "andamento-vendite-per-area": {
+          "completa": 677,
+          "frontmatter": 188,
+          "prosa": 282
+        },
+        "glossario-indicatori": {
+          "completa": 479,
+          "frontmatter": 30,
+          "prosa": 447
+        },
+        "politica-di-reso": {
+          "completa": 475,
+          "frontmatter": 28,
+          "prosa": 445
+        },
+        "resi-e-rimborsi": {
+          "completa": 959,
+          "frontmatter": 242,
+          "prosa": 362
+        },
+        "schema": {
+          "completa": 622,
+          "frontmatter": 143,
+          "prosa": 477
+        }
+      }
+    },
+    "token_skill": {
+      "v2": 443,
+      "v1": 356
+    },
+    "token_indice": 112,
+    "token_strumenti": {
+      "2": 493,
+      "1": 253,
+      "solo_testo": 108,
+      "solo_database": 80,
+      "router": 188
+    },
+    "domande_distinte": 225
+  },
+  "configurazioni": {
+    "solo_testo": {
+      "domande": 225,
+      "decisioni_corrette": 0.6044444444444445,
+      "risposte_corrette": 0.6044444444444445,
+      "risposte_errate": 89,
+      "discese": 0,
+      "precisione_discesa": null,
+      "richiamo_discesa": 0.0,
+      "mancate_discese": 89,
+      "discese_superflue": 0,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 15,
+      "senza_fonte": 0,
+      "risposte_livello_1": 110,
+      "risposte_livello_2": 0,
+      "risposte_livello_3": 0,
+      "query_complete": 0,
+      "query_controllo": 0,
+      "letture_registri": 0,
+      "token_letti": 1273.1644444444444,
+      "token_generati": 0.0,
+      "token_totali": 1273.1644444444444
+    },
+    "solo_database": {
+      "domande": 225,
+      "decisioni_corrette": 0.4622222222222222,
+      "risposte_corrette": 0.8444444444444444,
+      "risposte_errate": 35,
+      "discese": 190,
+      "precisione_discesa": 0.46842105263157896,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 101,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 15,
+      "senza_fonte": 20,
+      "risposte_livello_1": 0,
+      "risposte_livello_2": 0,
+      "risposte_livello_3": 190,
+      "query_complete": 190,
+      "query_controllo": 0,
+      "letture_registri": 0,
+      "token_letti": 405.9244444444444,
+      "token_generati": 67.03111111111112,
+      "token_totali": 472.9555555555556
+    },
+    "router": {
+      "domande": 225,
+      "decisioni_corrette": 0.5511111111111111,
+      "risposte_corrette": 1.0,
+      "risposte_errate": 0,
+      "discese": 190,
+      "precisione_discesa": 0.46842105263157896,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 101,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 15,
+      "senza_fonte": 0,
+      "risposte_livello_1": 0,
+      "risposte_livello_2": 0,
+      "risposte_livello_3": 190,
+      "query_complete": 190,
+      "query_controllo": 0,
+      "letture_registri": 0,
+      "token_letti": 685.3644444444444,
+      "token_generati": 67.03111111111112,
+      "token_totali": 752.3955555555556
+    },
+    "wiki_discesa_sempre": {
+      "domande": 225,
+      "decisioni_corrette": 0.5511111111111111,
+      "risposte_corrette": 1.0,
+      "risposte_errate": 0,
+      "discese": 195,
+      "precisione_discesa": 0.46842105263157896,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 101,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 10,
+      "senza_fonte": 0,
+      "risposte_livello_1": 0,
+      "risposte_livello_2": 180,
+      "risposte_livello_3": 15,
+      "query_complete": 195,
+      "query_controllo": 0,
+      "letture_registri": 195,
+      "token_letti": 1523.6888888888889,
+      "token_generati": 49.644444444444446,
+      "token_totali": 1573.3333333333333
+    },
+    "proposta_v1": {
+      "domande": 225,
+      "decisioni_corrette": 0.9333333333333333,
+      "risposte_corrette": 0.9822222222222222,
+      "risposte_errate": 4,
+      "discese": 118,
+      "precisione_discesa": 0.9067796610169492,
+      "richiamo_discesa": 0.963963963963964,
+      "mancate_discese": 4,
+      "discese_superflue": 11,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 15,
+      "senza_fonte": 0,
+      "risposte_livello_1": 72,
+      "risposte_livello_2": 52,
+      "risposte_livello_3": 66,
+      "query_complete": 118,
+      "query_controllo": 90,
+      "letture_registri": 0,
+      "token_letti": 1619.4222222222222,
+      "token_generati": 88.93333333333334,
+      "token_totali": 1708.3555555555556
+    },
+    "proposta_v2": {
+      "domande": 225,
+      "decisioni_corrette": 1.0,
+      "risposte_corrette": 1.0,
+      "risposte_errate": 0,
+      "discese": 94,
+      "precisione_discesa": 1.0,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 0,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 10,
+      "senza_fonte": 0,
+      "risposte_livello_1": 101,
+      "risposte_livello_2": 79,
+      "risposte_livello_3": 15,
+      "query_complete": 94,
+      "query_controllo": 3,
+      "letture_registri": 195,
+      "token_letti": 1523.568888888889,
+      "token_generati": 49.644444444444446,
+      "token_totali": 1573.2133333333334
+    },
+    "v2_senza_freschezza": {
+      "domande": 225,
+      "decisioni_corrette": 0.96,
+      "risposte_corrette": 0.96,
+      "risposte_errate": 9,
+      "discese": 85,
+      "precisione_discesa": 1.0,
+      "richiamo_discesa": 0.898876404494382,
+      "mancate_discese": 9,
+      "discese_superflue": 0,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 10,
+      "senza_fonte": 0,
+      "risposte_livello_1": 110,
+      "risposte_livello_2": 70,
+      "risposte_livello_3": 15,
+      "query_complete": 85,
+      "query_controllo": 0,
+      "letture_registri": 85,
+      "token_letti": 1523.4577777777777,
+      "token_generati": 49.644444444444446,
+      "token_totali": 1573.1022222222223
+    },
+    "v2_senza_tipi": {
+      "domande": 225,
+      "decisioni_corrette": 1.0,
+      "risposte_corrette": 0.9111111111111111,
+      "risposte_errate": 20,
+      "discese": 94,
+      "precisione_discesa": 1.0,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 0,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 10,
+      "senza_fonte": 0,
+      "risposte_livello_1": 101,
+      "risposte_livello_2": 79,
+      "risposte_livello_3": 15,
+      "query_complete": 94,
+      "query_controllo": 3,
+      "letture_registri": 195,
+      "token_letti": 1523.56,
+      "token_generati": 49.644444444444446,
+      "token_totali": 1573.2044444444443
+    },
+    "v2_senza_parametri": {
+      "domande": 225,
+      "decisioni_corrette": 0.9333333333333333,
+      "risposte_corrette": 0.9333333333333333,
+      "risposte_errate": 15,
+      "discese": 104,
+      "precisione_discesa": 1.0,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 0,
+      "chiarimenti_mancati": 15,
+      "chiarimenti": 0,
+      "senza_fonte": 0,
+      "risposte_livello_1": 101,
+      "risposte_livello_2": 89,
+      "risposte_livello_3": 15,
+      "query_complete": 104,
+      "query_controllo": 3,
+      "letture_registri": 205,
+      "token_letti": 1522.7466666666667,
+      "token_generati": 49.644444444444446,
+      "token_totali": 1572.391111111111
+    },
+    "v2_controllo_per_riga": {
+      "domande": 225,
+      "decisioni_corrette": 0.9422222222222222,
+      "risposte_corrette": 1.0,
+      "risposte_errate": 0,
+      "discese": 107,
+      "precisione_discesa": 0.8725490196078431,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 13,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 10,
+      "senza_fonte": 0,
+      "risposte_livello_1": 88,
+      "risposte_livello_2": 92,
+      "risposte_livello_3": 15,
+      "query_complete": 107,
+      "query_controllo": 3,
+      "letture_registri": 195,
+      "token_letti": 1523.6844444444444,
+      "token_generati": 49.644444444444446,
+      "token_totali": 1573.328888888889
+    },
+    "v2_per_domanda": {
+      "domande": 225,
+      "decisioni_corrette": 1.0,
+      "risposte_corrette": 1.0,
+      "risposte_errate": 0,
+      "discese": 94,
+      "precisione_discesa": 1.0,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 0,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 10,
+      "senza_fonte": 0,
+      "risposte_livello_1": 101,
+      "risposte_livello_2": 79,
+      "risposte_livello_3": 15,
+      "query_complete": 94,
+      "query_controllo": 49,
+      "letture_registri": 242,
+      "token_letti": 1523.568888888889,
+      "token_generati": 49.644444444444446,
+      "token_totali": 1573.2133333333334
+    },
+    "v2_per_domanda_senza_consolidamento": {
+      "domande": 225,
+      "decisioni_corrette": 1.0,
+      "risposte_corrette": 1.0,
+      "risposte_errate": 0,
+      "discese": 94,
+      "precisione_discesa": 1.0,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 0,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 10,
+      "senza_fonte": 0,
+      "risposte_livello_1": 101,
+      "risposte_livello_2": 79,
+      "risposte_livello_3": 15,
+      "query_complete": 94,
+      "query_controllo": 148,
+      "letture_registri": 242,
+      "token_letti": 1523.568888888889,
+      "token_generati": 49.644444444444446,
+      "token_totali": 1573.2133333333334
+    },
+    "v2_senza_predefiniti": {
+      "domande": 225,
+      "decisioni_corrette": 1.0,
+      "risposte_corrette": 1.0,
+      "risposte_errate": 0,
+      "discese": 89,
+      "precisione_discesa": 1.0,
+      "richiamo_discesa": 1.0,
+      "mancate_discese": 0,
+      "discese_superflue": 0,
+      "chiarimenti_mancati": 0,
+      "chiarimenti": 15,
+      "senza_fonte": 0,
+      "risposte_livello_1": 101,
+      "risposte_livello_2": 74,
+      "risposte_livello_3": 15,
+      "query_complete": 89,
+      "query_controllo": 3,
+      "letture_registri": 190,
+      "token_letti": 1523.4577777777777,
+      "token_generati": 49.644444444444446,
+      "token_totali": 1573.1022222222223
+    }
+  },
+  "composizione": [
+    {
+      "categoria": "A",
+      "titolo": "Definizioni, procedure e spiegazioni",
+      "n": 20,
+      "esempio": "Come si calcola il tasso di reso?",
+      "esiti_v2": {
+        "testo": 20
+      },
+      "esiti_v1": {
+        "testo": 20
+      }
+    },
+    {
+      "categoria": "B",
+      "titolo": "Valore al livello riportato nel testo",
+      "n": 50,
+      "esempio": "A quanto è arrivato il tasso di reso in Piemonte a marzo 2026?",
+      "esiti_v2": {
+        "testo": 47,
+        "dati": 3
+      },
+      "esiti_v1": {
+        "testo": 49,
+        "dati": 1
+      }
+    },
+    {
+      "categoria": "C",
+      "titolo": "Periodo successivo alla compilazione",
+      "n": 25,
+      "esempio": "Qual è stato il tasso di reso nel Lazio ad ottobre 2026?",
+      "esiti_v2": {
+        "dati": 25
+      },
+      "esiti_v1": {
+        "dati": 25
+      }
+    },
+    {
+      "categoria": "D",
+      "titolo": "Dettaglio più fine di quello del testo",
+      "n": 25,
+      "esempio": "A quanto è arrivato il tasso di reso nel punto vendita Emilia-Romagna 3 ad agosto 2026?",
+      "esiti_v2": {
+        "dati": 25
+      },
+      "esiti_v1": {
+        "dati": 25
+      }
+    },
+    {
+      "categoria": "E",
+      "titolo": "Aggregazione di misure additive",
+      "n": 25,
+      "esempio": "Quanti resi ci sono stati in Lombardia nel primo trimestre 2026?",
+      "esiti_v2": {
+        "testo": 23,
+        "dati": 2
+      },
+      "esiti_v1": {
+        "testo": 19,
+        "dati": 6
+      }
+    },
+    {
+      "categoria": "F",
+      "titolo": "Aggregazione del tasso di reso",
+      "n": 20,
+      "esempio": "Qual è stato il tasso di reso nel Lazio nel primo trimestre 2026?",
+      "esiti_v2": {
+        "testo": 20
+      },
+      "esiti_v1": {
+        "dati": 20
+      }
+    },
+    {
+      "categoria": "G",
+      "titolo": "Periodo anteriore alle viste",
+      "n": 15,
+      "esempio": "A quanto è arrivato il tasso di reso in Emilia-Romagna a marzo 2025?",
+      "esiti_v2": {
+        "dati": 15
+      },
+      "esiti_v1": {
+        "dati": 15
+      }
+    },
+    {
+      "categoria": "H",
+      "titolo": "Periodo mancante",
+      "n": 15,
+      "esempio": "Com'è andato il tasso di reso in Lombardia?",
+      "esiti_v2": {
+        "chiarimento": 15
+      },
+      "esiti_v1": {
+        "chiarimento": 15
+      }
+    },
+    {
+      "categoria": "I",
+      "titolo": "Elenchi e filtri non dichiarati",
+      "n": 15,
+      "esempio": "Quanti resi con motivo “difettoso” ci sono stati in Lombardia a settembre 2026?",
+      "esiti_v2": {
+        "dati": 15
+      },
+      "esiti_v1": {
+        "dati": 15
+      }
+    },
+    {
+      "categoria": "J",
+      "titolo": "Valore con spiegazione",
+      "n": 15,
+      "esempio": "Perché il tasso di reso del Lazio è salito a settembre 2026, e a quanto è arrivato?",
+      "esiti_v2": {
+        "testo": 11,
+        "testo_e_dati": 4
+      },
+      "esiti_v1": {
+        "testo": 11,
+        "testo_e_dati": 4
+      }
+    }
+  ],
+  "lint": {
+    "errori_contratto": [],
+    "riferimenti_mancanti": [],
+    "tabelle_non_coperte": [],
+    "viste_fuori_copertura": [],
+    "definizioni_discordanti": [],
+    "celle_da_ricompilare": [
+      {
+        "pagina": "andamento-vendite-per-area",
+        "misura": "fatturato",
+        "mese": "2026-08",
+        "luogo": "Emilia-Romagna",
+        "nel_testo": 52678.59,
+        "attuale": 52601.9,
+        "eta_giorni": 61
+      },
+      {
+        "pagina": "andamento-vendite-per-area",
+        "misura": "fatturato",
+        "mese": "2026-08",
+        "luogo": "Lazio",
+        "nel_testo": 35113.72,
+        "attuale": 35034.32,
+        "eta_giorni": 61
+      },
+      {
+        "pagina": "andamento-vendite-per-area",
+        "misura": "fatturato",
+        "mese": "2026-08",
+        "luogo": "Lombardia",
+        "nel_testo": 65089.89,
+        "attuale": 65046.05,
+        "eta_giorni": 61
+      },
+      {
+        "pagina": "andamento-vendite-per-area",
+        "misura": "fatturato",
+        "mese": "2026-08",
+        "luogo": "Veneto",
+        "nel_testo": 53264.53,
+        "attuale": 53247.71,
+        "eta_giorni": 61
+      },
+      {
+        "pagina": "andamento-vendite-per-area",
+        "misura": "fatturato",
+        "mese": "2026-09",
+        "luogo": "Emilia-Romagna",
+        "nel_testo": 60081.05,
+        "attuale": 60033.2,
+        "eta_giorni": 31
+      },
+      {
+        "pagina": "andamento-vendite-per-area",
+        "misura": "fatturato",
+        "mese": "2026-09",
+        "luogo": "Lombardia",
+        "nel_testo": 96633.25,
+        "attuale": 96468.27,
+        "eta_giorni": 31
+      },
+      {
+        "pagina": "andamento-vendite-per-area",
+        "misura": "fatturato",
+        "mese": "2026-09",
+        "luogo": "Piemonte",
+        "nel_testo": 58462.64,
+        "attuale": 58458.13,
+        "eta_giorni": 31
+      },
+      {
+        "pagina": "andamento-vendite-per-area",
+        "misura": "fatturato",
+        "mese": "2026-09",
+        "luogo": "Veneto",
+        "nel_testo": 63407.33,
+        "attuale": 63397.23,
+        "eta_giorni": 31
+      }
+    ],
+    "violazioni_consolidamento": [],
+    "viste_verificate": 3,
+    "celle_verificate": 180,
+    "registro_decisioni": {
+      "esiti": {
+        "testo": 121,
+        "dati": 90,
+        "chiarimento": 10,
+        "testo_e_dati": 4
+      },
+      "motivi": {
+        "domanda concettuale": 20,
+        "vista compatibile e aggiornata": 101,
+        "dati modificati dopo la compilazione": 9,
+        "periodo non coperto dal testo": 45,
+        "dettaglio piu' fine di quello del testo": 25,
+        "manca il periodo": 10,
+        "richiesta non esprimibile come misura e livelli": 15
+      },
+      "livelli": {
+        "None": 30,
+        "1": 101,
+        "2": 79,
+        "3": 15
+      },
+      "terzo_livello": [
+        {
+          "forma": "SELECT COUNT(*) FROM resi JOIN ordini ON ordini.id = resi.ordine_id JOIN punti_vendita ON punti_vendita.id = ordini.punto_vendita_id JOIN aree ON aree.id = punti_vendita.area_id WHERE resi.data_reso BETWEEN ? AND ? AND aree.nome = ? AND resi.motivo = ?",
+          "richieste": 6
+        },
+        {
+          "forma": "SELECT COUNT(*) FROM ordini JOIN punti_vendita ON punti_vendita.id = ordini.punto_vendita_id JOIN aree ON aree.id = punti_vendita.area_id WHERE ordini.data_consegna BETWEEN ? AND ? AND aree.nome = ? AND ordini.importo > ?",
+          "richieste": 5
+        },
+        {
+          "forma": "SELECT articoli.nome, COUNT(*) AS n FROM resi JOIN ordini ON ordini.id = resi.ordine_id JOIN articoli ON articoli.id = ordini.articolo_id JOIN punti_vendita ON punti_vendita.id = ordini.punto_vendita_id JOIN aree ON aree.id = punti_vendita.area_id WHERE resi.data_reso BETWEEN ? AND ? AND aree.nome = ? GROUP BY articoli.nome ORDER BY n DESC, articoli.nome LIMIT ?",
+          "richieste": 4
+        }
+      ]
+    }
+  }
+}
