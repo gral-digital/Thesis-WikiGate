@@ -1,0 +1,7 @@
+-- Ordini non annullati con uno sconto
+SELECT strftime('%Y-%m', o.created_at) AS mese, m.name AS mercato, COUNT(*) AS ordini_con_sconto
+FROM shopify_orders o
+JOIN shopify_market_regions r ON r.country_code = o.shipping_country_code
+JOIN shopify_markets m ON m.id = r.market_id
+WHERE o.created_at BETWEEN :dal AND :al AND o.cancelled_at IS NULL AND o.total_discounts > 0
+GROUP BY mese, mercato
